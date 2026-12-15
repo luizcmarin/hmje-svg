@@ -1,0 +1,126 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Luiz Marin
+
+# ══════════════════════════════════════════════════════════════════════════
+# 내장 아이콘 / built-in icons
+#
+# assets/icons/*.svg 파일들이다. 컴파일할 때 실행 파일 안에 들어가고, 쓸 때 svg.hmje가 읽는다.
+# The files in assets/icons/*.svg. They are embedded in the executable at compile time and
+# read by svg.hmje when drawn. They are plain SVG: open them in any browser or editor.
+#
+# 아이콘 더하기 / adding an icon
+#   1. assets/icons/이름.svg 를 넣는다 (24×24, 선 2, 둥근 끝 권장).
+#      Put assets/icons/name.svg in place (24×24, stroke 2, round caps recommended).
+#   2. 아래에 `전역 상수` 한 줄, `아이콘이름들`에 이름 하나, `아이콘글찾기`에 두 줄을 더한다.
+#      Add one `전역 상수` line below, the name to `아이콘이름들`, and two lines to `아이콘글찾기`.
+# 아이콘은 모두 새로 그린 것이다. / All icons were drawn from scratch.
+# ══════════════════════════════════════════════════════════════════════════
+
+전역 상수 아이콘파일_alert_triangle은 파일 "icons/alert-triangle.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_arrow_right은 파일 "icons/arrow-right.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_bell은 파일 "icons/bell.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_check은 파일 "icons/check.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_chevron_down은 파일 "icons/chevron-down.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_chevron_left은 파일 "icons/chevron-left.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_chevron_right은 파일 "icons/chevron-right.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_chevrons_left은 파일 "icons/chevrons-left.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_chevrons_right은 파일 "icons/chevrons-right.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_circle_check은 파일 "icons/circle-check.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_circle_x은 파일 "icons/circle-x.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_eye은 파일 "icons/eye.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_eye_off은 파일 "icons/eye-off.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_heart은 파일 "icons/heart.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_heart_filled은 파일 "icons/heart-filled.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_home은 파일 "icons/home.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_inbox은 파일 "icons/inbox.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_info_circle은 파일 "icons/info-circle.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_loader은 파일 "icons/loader.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_lock은 파일 "icons/lock.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_mail은 파일 "icons/mail.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_minus은 파일 "icons/minus.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_moon은 파일 "icons/moon.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_plus은 파일 "icons/plus.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_search은 파일 "icons/search.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_star은 파일 "icons/star.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_star_filled은 파일 "icons/star-filled.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_sun은 파일 "icons/sun.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_trash은 파일 "icons/trash.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_trending_down은 파일 "icons/trending-down.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_trending_up은 파일 "icons/trending-up.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_user은 파일 "icons/user.svg"이고, 자연수8의 고정배열이다.
+전역 상수 아이콘파일_x은 파일 "icons/x.svg"이고, 자연수8의 고정배열이다.
+
+# 내장 아이콘 이름 목록 / names of the built-in icons
+공개 상수 아이콘이름들은 ["alert-triangle", "arrow-right", "bell", "check", "chevron-down", "chevron-left", "chevron-right", "chevrons-left", "chevrons-right", "circle-check", "circle-x", "eye", "eye-off", "heart", "heart-filled", "home", "inbox", "info-circle", "loader", "lock", "mail", "minus", "moon", "plus", "search", "star", "star-filled", "sun", "trash", "trending-down", "trending-up", "user", "x"]이고, 문자열의 배열이다.
+
+# 이름으로 SVG 글을 찾는다. 없으면 빈 문자열. / SVG text by name; empty if unknown.
+공개 함수 아이콘글찾기는 (이름: 문자열)를 받아
+    변수 글은 ""이고, 문자열이다.
+    위험 작업은
+        만약 이름 == "alert-triangle"이면
+            글은 바이트영역문자열(아이콘파일_alert_triangle의 주소, 아이콘파일_alert_triangle.길이)이다.
+        만약 이름 == "arrow-right"이면
+            글은 바이트영역문자열(아이콘파일_arrow_right의 주소, 아이콘파일_arrow_right.길이)이다.
+        만약 이름 == "bell"이면
+            글은 바이트영역문자열(아이콘파일_bell의 주소, 아이콘파일_bell.길이)이다.
+        만약 이름 == "check"이면
+            글은 바이트영역문자열(아이콘파일_check의 주소, 아이콘파일_check.길이)이다.
+        만약 이름 == "chevron-down"이면
+            글은 바이트영역문자열(아이콘파일_chevron_down의 주소, 아이콘파일_chevron_down.길이)이다.
+        만약 이름 == "chevron-left"이면
+            글은 바이트영역문자열(아이콘파일_chevron_left의 주소, 아이콘파일_chevron_left.길이)이다.
+        만약 이름 == "chevron-right"이면
+            글은 바이트영역문자열(아이콘파일_chevron_right의 주소, 아이콘파일_chevron_right.길이)이다.
+        만약 이름 == "chevrons-left"이면
+            글은 바이트영역문자열(아이콘파일_chevrons_left의 주소, 아이콘파일_chevrons_left.길이)이다.
+        만약 이름 == "chevrons-right"이면
+            글은 바이트영역문자열(아이콘파일_chevrons_right의 주소, 아이콘파일_chevrons_right.길이)이다.
+        만약 이름 == "circle-check"이면
+            글은 바이트영역문자열(아이콘파일_circle_check의 주소, 아이콘파일_circle_check.길이)이다.
+        만약 이름 == "circle-x"이면
+            글은 바이트영역문자열(아이콘파일_circle_x의 주소, 아이콘파일_circle_x.길이)이다.
+        만약 이름 == "eye"이면
+            글은 바이트영역문자열(아이콘파일_eye의 주소, 아이콘파일_eye.길이)이다.
+        만약 이름 == "eye-off"이면
+            글은 바이트영역문자열(아이콘파일_eye_off의 주소, 아이콘파일_eye_off.길이)이다.
+        만약 이름 == "heart"이면
+            글은 바이트영역문자열(아이콘파일_heart의 주소, 아이콘파일_heart.길이)이다.
+        만약 이름 == "heart-filled"이면
+            글은 바이트영역문자열(아이콘파일_heart_filled의 주소, 아이콘파일_heart_filled.길이)이다.
+        만약 이름 == "home"이면
+            글은 바이트영역문자열(아이콘파일_home의 주소, 아이콘파일_home.길이)이다.
+        만약 이름 == "inbox"이면
+            글은 바이트영역문자열(아이콘파일_inbox의 주소, 아이콘파일_inbox.길이)이다.
+        만약 이름 == "info-circle"이면
+            글은 바이트영역문자열(아이콘파일_info_circle의 주소, 아이콘파일_info_circle.길이)이다.
+        만약 이름 == "loader"이면
+            글은 바이트영역문자열(아이콘파일_loader의 주소, 아이콘파일_loader.길이)이다.
+        만약 이름 == "lock"이면
+            글은 바이트영역문자열(아이콘파일_lock의 주소, 아이콘파일_lock.길이)이다.
+        만약 이름 == "mail"이면
+            글은 바이트영역문자열(아이콘파일_mail의 주소, 아이콘파일_mail.길이)이다.
+        만약 이름 == "minus"이면
+            글은 바이트영역문자열(아이콘파일_minus의 주소, 아이콘파일_minus.길이)이다.
+        만약 이름 == "moon"이면
+            글은 바이트영역문자열(아이콘파일_moon의 주소, 아이콘파일_moon.길이)이다.
+        만약 이름 == "plus"이면
+            글은 바이트영역문자열(아이콘파일_plus의 주소, 아이콘파일_plus.길이)이다.
+        만약 이름 == "search"이면
+            글은 바이트영역문자열(아이콘파일_search의 주소, 아이콘파일_search.길이)이다.
+        만약 이름 == "star"이면
+            글은 바이트영역문자열(아이콘파일_star의 주소, 아이콘파일_star.길이)이다.
+        만약 이름 == "star-filled"이면
+            글은 바이트영역문자열(아이콘파일_star_filled의 주소, 아이콘파일_star_filled.길이)이다.
+        만약 이름 == "sun"이면
+            글은 바이트영역문자열(아이콘파일_sun의 주소, 아이콘파일_sun.길이)이다.
+        만약 이름 == "trash"이면
+            글은 바이트영역문자열(아이콘파일_trash의 주소, 아이콘파일_trash.길이)이다.
+        만약 이름 == "trending-down"이면
+            글은 바이트영역문자열(아이콘파일_trending_down의 주소, 아이콘파일_trending_down.길이)이다.
+        만약 이름 == "trending-up"이면
+            글은 바이트영역문자열(아이콘파일_trending_up의 주소, 아이콘파일_trending_up.길이)이다.
+        만약 이름 == "user"이면
+            글은 바이트영역문자열(아이콘파일_user의 주소, 아이콘파일_user.길이)이다.
+        만약 이름 == "x"이면
+            글은 바이트영역문자열(아이콘파일_x의 주소, 아이콘파일_x.길이)이다.
+    글을 문자열로 반환한다.

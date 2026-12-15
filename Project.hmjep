@@ -1,0 +1,27 @@
+프로젝트 SvgEngineProject의
+    버전은 "0.1.0"이다.
+
+모듈 SvgEngine의
+    원본 경로는 "Sources/SvgEngine"이고,
+    의존 라이브러리는
+        HmjeUI와,
+        HmjeGraphics와,
+        기반이다.
+
+모듈 SvgEngineDemo의
+    원본 경로는 "Sources/SvgEngineDemo"이고,
+    자원 경로는 "assets"이고,
+    의존 모듈은 SvgEngine이고,
+    의존 라이브러리는
+        HmjeUI와,
+        HmjeGraphics와,
+        기반이다.
+
+라이브러리 SvgEngine의
+    내보내는 모듈은 SvgEngine이다.
+
+앱 SvgEngineDemo의
+    시작 모듈은 SvgEngineDemo이고,
+    지원 플랫폼은
+        Windows 11 이상과,
+        macOS 14 이상이다.

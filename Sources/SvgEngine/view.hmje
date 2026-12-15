@@ -1,0 +1,54 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Luiz Marin
+
+HmjeUI를 가져온다.
+HmjeGraphics를 가져온다.
+
+# SVG 글을 그리는 화면 / a view that draws SVG text
+#
+#   SVG화면의
+#       svg는 "<svg viewBox='0 0 24 24'><circle cx='12' cy='12' r='8'/></svg>"이고,
+#       크기는 24이고,                    # 논리 화소 / logical pixels
+#       색은 색상HEX("#C2255C")이고,       # 선택, 없으면 테마의 글자색 / optional, else the theme text colour
+#       회전각도는 45.0이다.              # 선택, 도 / optional, degrees
+#
+# 돌릴 때는 노드의 `회전` 대신 `회전각도`를 쓴다: 다시 표본화하지 않아 선명하다.
+# To rotate, use `회전각도` rather than the node `회전`: nothing is resampled, so it stays sharp.
+
+# 준 색, 없으면(빈칠) 테마의 글자색 / the given colour, else the theme text colour
+공개 함수 SVG칠고르기는 (색: 색상, 테마: 시스템테마종류)를 받아
+    만약 SVG색값(색) == 0이면
+        만약 테마 == 시스템테마종류의 다크이면
+            색상HEX("#E2E5E7")를 색상으로 반환한다.
+        색상HEX("#2D3136")를 색상으로 반환한다.
+    색을 색상으로 반환한다.
+
+# 이미 읽은 그림을 놓는다. 입력은 통과시킨다. / Places a parsed drawing; input passes through.
+공개 화면 SVG그림판의
+    그림은 SVG그림이다.
+    색은 빈칠()이고, 색상이다.
+    회전각도는 0.0이고, 실수이다.
+    물려받은 테마는 시스템테마종류이다.
+    그리는 내용은
+        겹침배치의
+            너비는 그림.크기이고,
+            높이는 그림.크기이고,
+            입력 통과는 참이고,
+            내용은
+                캔버스의
+                    너비는 그림.크기이고,
+                    높이는 그림.크기이고,
+                    그리기는 그래픽과 영역을 받아
+                        그래픽은 SVG그림그리기(그래픽, 그림, 영역, SVG칠고르기(색, 테마), 회전각도)이다.
+                    갱신키는 SVG갱신키(그림, SVG칠고르기(색, 테마), 회전각도)이다.
+
+공개 화면 SVG화면의
+    svg는 ""이고, 문자열이다.
+    크기는 24이고, 자연수이다.
+    색은 빈칠()이고, 색상이다.
+    회전각도는 0.0이고, 실수이다.
+    그리는 내용은
+        SVG그림판의
+            그림은 SVG그리기(svg, 크기)이고,
+            색은 색이고,
+            회전각도는 회전각도이다.
