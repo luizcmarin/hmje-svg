@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- clip-path, group opacity, gradient -->
+  <defs>
+    <clipPath id="window"><rect x="8" y="8" width="104" height="104" rx="24"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#4263eb"/>
+      <stop offset=".6" stop-color="#ff8787"/>
+      <stop offset="1" stop-color="#ffd43b"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#window)">
+    <rect width="120" height="120" fill="url(#sky)"/>
+    <circle cx="78" cy="62" r="16" fill="#fff3bf"/>
+    <g opacity=".75" fill="#fff"><circle cx="34" cy="36" r="8"/><circle cx="44" cy="32" r="10"/><circle cx="55" cy="37" r="7"/></g>
+    <path d="M0 92L34 58L58 84L80 66L120 100V120H0Z" fill="#364fc7"/>
+    <path d="M0 104Q30 88 62 102T120 98V120H0Z" fill="#1b2559"/>
+  </g>
+</svg>

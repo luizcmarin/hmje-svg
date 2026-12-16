@@ -1,0 +1,109 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Luiz Marin
+
+기반을 가져온다.
+
+# 색 / colours
+#
+# 색 하나는 AARRGGBB 수다. `currentColor`는 그릴 때 정해지므로 따로 표시해 둔다.
+# A colour is one AARRGGBB number. `currentColor` is only known when drawing, so it is a marker.
+
+전역 상수 SVG현재색은 0x100000000이고, 자연수이다.
+전역 상수 SVG틀린색은 0x200000000이고, 자연수이다.
+
+# " 이름 rrggbb" 148개 / 148 " name rrggbb" entries
+전역 상수 SVG색이름글은 " aliceblue f0f8ff antiquewhite faebd7 aqua 00ffff aquamarine 7fffd4 azure f0ffff beige f5f5dc bisque ffe4c4 black 000000 blanchedalmond ffebcd blue 0000ff blueviolet 8a2be2 brown a52a2a burlywood deb887 cadetblue 5f9ea0 chartreuse 7fff00 chocolate d2691e coral ff7f50 cornflowerblue 6495ed cornsilk fff8dc crimson dc143c cyan 00ffff darkblue 00008b darkcyan 008b8b darkgoldenrod b8860b darkgray a9a9a9 darkgreen 006400 darkgrey a9a9a9 darkkhaki bdb76b darkmagenta 8b008b darkolivegreen 556b2f darkorange ff8c00 darkorchid 9932cc darkred 8b0000 darksalmon e9967a darkseagreen 8fbc8f darkslateblue 483d8b darkslategray 2f4f4f darkslategrey 2f4f4f darkturquoise 00ced1 darkviolet 9400d3 deeppink ff1493 deepskyblue 00bfff dimgray 696969 dimgrey 696969 dodgerblue 1e90ff firebrick b22222 floralwhite fffaf0 forestgreen 228b22 fuchsia ff00ff gainsboro dcdcdc ghostwhite f8f8ff gold ffd700 goldenrod daa520 gray 808080 green 008000 greenyellow adff2f grey 808080 honeydew f0fff0 hotpink ff69b4 indianred cd5c5c indigo 4b0082 ivory fffff0 khaki f0e68c lavender e6e6fa lavenderblush fff0f5 lawngreen 7cfc00 lemonchiffon fffacd lightblue add8e6 lightcoral f08080 lightcyan e0ffff lightgoldenrodyellow fafad2 lightgray d3d3d3 lightgreen 90ee90 lightgrey d3d3d3 lightpink ffb6c1 lightsalmon ffa07a lightseagreen 20b2aa lightskyblue 87cefa lightslategray 778899 lightslategrey 778899 lightsteelblue b0c4de lightyellow ffffe0 lime 00ff00 limegreen 32cd32 linen faf0e6 magenta ff00ff maroon 800000 mediumaquamarine 66cdaa mediumblue 0000cd mediumorchid ba55d3 mediumpurple 9370db mediumseagreen 3cb371 mediumslateblue 7b68ee mediumspringgreen 00fa9a mediumturquoise 48d1cc mediumvioletred c71585 midnightblue 191970 mintcream f5fffa mistyrose ffe4e1 moccasin ffe4b5 navajowhite ffdead navy 000080 oldlace fdf5e6 olive 808000 olivedrab 6b8e23 orange ffa500 orangered ff4500 orchid da70d6 palegoldenrod eee8aa palegreen 98fb98 paleturquoise afeeee palevioletred db7093 papayawhip ffefd5 peachpuff ffdab9 peru cd853f pink ffc0cb plum dda0dd powderblue b0e0e6 purple 800080 rebeccapurple 663399 red ff0000 rosybrown bc8f8f royalblue 4169e1 saddlebrown 8b4513 salmon fa8072 sandybrown f4a460 seagreen 2e8b57 seashell fff5ee sienna a0522d silver c0c0c0 skyblue 87ceeb slateblue 6a5acd slategray 708090 slategrey 708090 snow fffafa springgreen 00ff7f steelblue 4682b4 tan d2b48c teal 008080 thistle d8bfd8 tomato ff6347 turquoise 40e0d0 violet ee82ee wheat f5deb3 white ffffff whitesmoke f5f5f5 yellow ffff00 yellowgreen 9acd32 "이고, 문자열이다.
+
+함수 색수는 (알파: 자연수, 빨강: 자연수, 초록: 자연수, 파랑: 자연수)를 받아
+    (((알파 * 256 + 빨강) * 256 + 초록) * 256 + 파랑)을 자연수로 반환한다.
+
+# 0..255로 반올림 / rounds into 0..255
+함수 색칸은 (v: 실수)를 받아
+    자연수(정수(반올림(실수제한(v, 0.0, 255.0))))를 자연수로 반환한다.
+
+# 16진수 글자 하나, 아니면 16 / one hex digit, else 16
+함수 십육진값은 (b: 자연수)를 받아
+    만약 b >= 48 그리고 b <= 57이면
+        (b - 48)을 자연수로 반환한다.
+    만약 b >= 97 그리고 b <= 102이면
+        (b - 87)을 자연수로 반환한다.
+    만약 b >= 65 그리고 b <= 70이면
+        (b - 55)를 자연수로 반환한다.
+    16을 자연수로 반환한다.
+
+# `처음`부터 16진수 3·4·6·8자리 / 3, 4, 6 or 8 hex digits from `처음`
+함수 십육진색은 (글: 문자열, 처음: 자연수, 자리: 자연수)를 받아
+    만약 자리 != 3 그리고 자리 != 4 그리고 자리 != 6 그리고 자리 != 8이면
+        SVG틀린색을 자연수로 반환한다.
+    변수 k는 0이고, 자연수이다.
+    변수 칸들은 [0, 0, 0, 0, 0, 0, 15, 15]이고, 자연수의 배열이다.
+    k < 자리일 동안
+        상수 값은 십육진값(글바이트(글, 처음 + k))이고, 자연수이다.
+        만약 값 > 15이면
+            SVG틀린색을 자연수로 반환한다.
+        만약 자리 <= 4이면
+            칸들[k * 2]는 값이다.
+            칸들[k * 2 + 1]은 값이다.
+        아니면
+            칸들[k]는 값이다.
+        k는 k + 1이다.
+    색수(칸들[6] * 16 + 칸들[7], 칸들[0] * 16 + 칸들[1], 칸들[2] * 16 + 칸들[3], 칸들[4] * 16 + 칸들[5])를 자연수로 반환한다.
+
+# 색상환의 한 성분 (CSS Color 4) / one channel of an HSL colour (CSS Color 4)
+함수 색상환성분은 (n: 실수, h: 실수, s: 실수, l: 실수)를 받아
+    상수 k0은 n + h / 30.0이고, 실수이다.
+    상수 k는 k0 - 바닥(k0 / 12.0) * 12.0이고, 실수이다.
+    상수 a는 s * 실수최소(l, 1.0 - l)이고, 실수이다.
+    상수 안은 실수최대(-1.0, 실수최소(실수최소(k - 3.0, 9.0 - k), 1.0))이고, 실수이다.
+    ((l - a * 안) * 255.0)을 실수로 반환한다.
+
+# rgb() rgba() hsl() hsla(): 쉼표나 빈칸, 알파는 `/` 뒤도 된다. / commas or spaces, alpha may follow `/`
+함수 함수색은 (글: 문자열)를 받아
+    변수 i는 바이트찾기(글, 40, 0) + 1이고, 자연수이다.
+    변수 값들은 []이고, 실수의 배열이다.
+    변수 백분율들은 []이고, 참거짓의 배열이다.
+    i < 글.길이일 동안
+        상수 읽음은 수읽기(글, i)이고, 수읽기결과이다.
+        만약 읽음.끝 == i이면
+            i는 i + 1이다.
+        아니면
+            값들에 읽음.값을 추가한다.
+            백분율들에 (글바이트(글, 읽음.끝) == 37)을 추가한다.
+            i는 읽음.끝이다.
+    만약 값들.길이 < 3이면
+        SVG틀린색을 자연수로 반환한다.
+    변수 알파는 1.0이고, 실수이다.
+    만약 값들.길이 > 3이면
+        알파는 값들[3]이다.
+        만약 백분율들[3]이면
+            알파는 알파 / 100.0이다.
+    상수 알파칸은 색칸(알파 * 255.0)이고, 자연수이다.
+    만약 여기서시작하나(글, 0, "hsl")이면
+        상수 s는 실수제한(값들[1] / 100.0, 0.0, 1.0)이고, 실수이다.
+        상수 l은 실수제한(값들[2] / 100.0, 0.0, 1.0)이고, 실수이다.
+        색수(알파칸, 색칸(색상환성분(0.0, 값들[0], s, l)), 색칸(색상환성분(8.0, 값들[0], s, l)), 색칸(색상환성분(4.0, 값들[0], s, l)))를 자연수로 반환한다.
+    변수 k는 0이고, 자연수이다.
+    k < 3일 동안
+        만약 백분율들[k]이면
+            값들[k]는 값들[k] * 2.55이다.
+        k는 k + 1이다.
+    색수(알파칸, 색칸(값들[0]), 색칸(값들[1]), 색칸(값들[2]))를 자연수로 반환한다.
+
+# 색 글 하나 → AARRGGBB. 모르면 SVG틀린색. / One colour text → AARRGGBB, SVG틀린색 if unknown.
+함수 색읽기는 (원문: 문자열)를 받아
+    상수 글은 문자열ASCII소문자(빈칸떼기(원문))이고, 문자열이다.
+    만약 글바이트(글, 0) == 35이면
+        십육진색(글, 1, 글.길이 - 1)을 자연수로 반환한다.
+    만약 글 == "currentcolor"이면
+        SVG현재색을 자연수로 반환한다.
+    만약 글 == "transparent"이면
+        0을 자연수로 반환한다.
+    만약 여기서시작하나(글, 0, "rgb") 또는 여기서시작하나(글, 0, "hsl")이면
+        함수색(글)을 자연수로 반환한다.
+    만약 글 == ""이면
+        SVG틀린색을 자연수로 반환한다.
+    상수 찾을글은 " " + 글 + " "이고, 문자열이다.
+    상수 자리는 조각찾기(SVG색이름글, 찾을글, 0)이고, 자연수이다.
+    만약 자리 >= SVG색이름글.길이이면
+        SVG틀린색을 자연수로 반환한다.
+    십육진색(SVG색이름글, 자리 + 찾을글.길이, 6)을 자연수로 반환한다.

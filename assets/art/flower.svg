@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- use, transform, gradient -->
+  <defs>
+    <linearGradient id="petal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f783ac"/>
+      <stop offset="1" stop-color="#9c36b5"/>
+    </linearGradient>
+    <radialGradient id="heart">
+      <stop offset="0" stop-color="#fff3bf"/>
+      <stop offset="1" stop-color="#f59f00"/>
+    </radialGradient>
+    <path id="p" d="M60 56C44 40 48 14 60 8C72 14 76 40 60 56Z" fill="url(#petal)" fill-opacity=".85"/>
+  </defs>
+  <use href="#p"/>
+  <use href="#p" transform="rotate(45 60 60)"/>
+  <use href="#p" transform="rotate(90 60 60)"/>
+  <use href="#p" transform="rotate(135 60 60)"/>
+  <use href="#p" transform="rotate(180 60 60)"/>
+  <use href="#p" transform="rotate(225 60 60)"/>
+  <use href="#p" transform="rotate(270 60 60)"/>
+  <use href="#p" transform="rotate(315 60 60)"/>
+  <circle cx="60" cy="60" r="11" fill="url(#heart)"/>
+</svg>

@@ -7,11 +7,13 @@ HmjeGraphics를 가져온다.
 # SVG 글을 그리는 화면 / a view that draws SVG text
 #
 #   SVG화면의
-#       svg는 "<svg viewBox='0 0 24 24'><circle cx='12' cy='12' r='8'/></svg>"이고,
+#       svg는 "<svg viewBox='0 0 24 24'><rect x='5' y='5' width='14' height='14' rx='3' fill='currentColor'/></svg>"이고,
 #       크기는 24이고,                    # 논리 화소 / logical pixels
-#       색은 색상HEX("#C2255C")이고,       # 선택, 없으면 테마의 글자색 / optional, else the theme text colour
+#       색은 색상HEX("#C2255C")이고,       # 선택: currentColor의 색 / optional: the colour of currentColor
+#       단색은 참이고,                    # 선택: 그림 전체를 `색`으로 / optional: paint everything in `색`
 #       회전각도는 45.0이다.              # 선택, 도 / optional, degrees
 #
+# 정사각형이 아니면 `크기` 대신 `가로`와 `세로`를 쓴다. / For other shapes use `가로` and `세로`.
 # 돌릴 때는 노드의 `회전` 대신 `회전각도`를 쓴다: 다시 표본화하지 않아 선명하다.
 # To rotate, use `회전각도` rather than the node `회전`: nothing is resampled, so it stays sharp.
 
@@ -23,32 +25,42 @@ HmjeGraphics를 가져온다.
         색상HEX("#2D3136")를 색상으로 반환한다.
     색을 색상으로 반환한다.
 
+함수 SVG변길이는 (준값: 자연수, 크기: 자연수)를 받아
+    만약 준값 == 0이면
+        크기를 자연수로 반환한다.
+    준값을 자연수로 반환한다.
+
 # 이미 읽은 그림을 놓는다. 입력은 통과시킨다. / Places a parsed drawing; input passes through.
 공개 화면 SVG그림판의
     그림은 SVG그림이다.
     색은 빈칠()이고, 색상이다.
+    단색은 거짓이고, 참거짓이다.
     회전각도는 0.0이고, 실수이다.
     물려받은 테마는 시스템테마종류이다.
     그리는 내용은
         겹침배치의
-            너비는 그림.크기이고,
-            높이는 그림.크기이고,
+            너비는 그림.가로이고,
+            높이는 그림.세로이고,
             입력 통과는 참이고,
             내용은
                 캔버스의
-                    너비는 그림.크기이고,
-                    높이는 그림.크기이고,
+                    너비는 그림.가로이고,
+                    높이는 그림.세로이고,
                     그리기는 그래픽과 영역을 받아
-                        그래픽은 SVG그림그리기(그래픽, 그림, 영역, SVG칠고르기(색, 테마), 회전각도)이다.
-                    갱신키는 SVG갱신키(그림, SVG칠고르기(색, 테마), 회전각도)이다.
+                        그래픽은 SVG그림그리기(그래픽, 그림, 영역, SVG칠고르기(색, 테마), 회전각도, 단색)이다.
+                    갱신키는 SVG갱신키(그림, SVG칠고르기(색, 테마), 회전각도, 단색)이다.
 
 공개 화면 SVG화면의
     svg는 ""이고, 문자열이다.
     크기는 24이고, 자연수이다.
+    가로는 0이고, 자연수이다.
+    세로는 0이고, 자연수이다.
     색은 빈칠()이고, 색상이다.
+    단색은 거짓이고, 참거짓이다.
     회전각도는 0.0이고, 실수이다.
     그리는 내용은
         SVG그림판의
-            그림은 SVG그리기(svg, 크기)이고,
+            그림은 SVG상자그리기(svg, SVG변길이(가로, 크기), SVG변길이(세로, 크기))이고,
             색은 색이고,
+            단색은 단색이고,
             회전각도는 회전각도이다.

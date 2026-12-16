@@ -1,0 +1,28 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Luiz Marin
+
+# assets/art/*.svg: 여러 색, 그라데이션, 글자, CSS, 점선, 자르기를 쓰는 그림. 새로 그린 것이다.
+# assets/art/*.svg: drawings with many colours, gradients, text, CSS, dashes and clipping, drawn
+# from scratch.
+
+전역 상수 그림파일_chart는 파일 "art/chart.svg"이고, 자연수8의 고정배열이다.
+전역 상수 그림파일_flower는 파일 "art/flower.svg"이고, 자연수8의 고정배열이다.
+전역 상수 그림파일_gauge는 파일 "art/gauge.svg"이고, 자연수8의 고정배열이다.
+전역 상수 그림파일_hangul은 파일 "art/hangul.svg"이고, 자연수8의 고정배열이다.
+전역 상수 그림파일_landscape는 파일 "art/landscape.svg"이고, 자연수8의 고정배열이다.
+
+# 이름으로 SVG 글을 찾는다. 없으면 빈 문자열. / SVG text by name; empty if unknown.
+공개 함수 그림글찾기는 (이름: 문자열)를 받아
+    변수 글은 ""이고, 문자열이다.
+    위험 작업은
+        만약 이름 == "chart"이면
+            글은 바이트영역문자열(그림파일_chart의 주소, 그림파일_chart.길이)이다.
+        만약 이름 == "flower"이면
+            글은 바이트영역문자열(그림파일_flower의 주소, 그림파일_flower.길이)이다.
+        만약 이름 == "gauge"이면
+            글은 바이트영역문자열(그림파일_gauge의 주소, 그림파일_gauge.길이)이다.
+        만약 이름 == "hangul"이면
+            글은 바이트영역문자열(그림파일_hangul의 주소, 그림파일_hangul.길이)이다.
+        만약 이름 == "landscape"이면
+            글은 바이트영역문자열(그림파일_landscape의 주소, 그림파일_landscape.길이)이다.
+    글을 문자열로 반환한다.

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <defs>
+    <radialGradient id="a"><stop offset="0" stop-color="white"/><stop offset="1" stop-color="#1971c2"/></radialGradient>
+    <radialGradient id="b" href="#a" fx="0.3" fy="0.3"/>
+    <radialGradient id="c" gradientUnits="userSpaceOnUse" cx="200" cy="40" r="12" spreadMethod="repeat"><stop offset="0" stop-color="#ffe066"/><stop offset="1" stop-color="#e8590c"/></radialGradient>
+    <radialGradient id="d" cx="50%" cy="50%" r="50%" fr="20%"><stop offset="0" stop-color="#2f9e44"/><stop offset="1" stop-color="#2f9e44" stop-opacity="0"/></radialGradient>
+    <radialGradient id="e" gradientTransform="translate(0.2 0) scale(0.6 1)"><stop offset="0" stop-color="hsl(300 70% 60%)"/><stop offset="1" stop-color="rgb(30 30 60)"/></radialGradient>
+  </defs>
+  <circle cx="40" cy="40" r="30" fill="url(#a)"/>
+  <circle cx="120" cy="40" r="30" fill="url(#b)"/>
+  <rect x="170" y="10" width="60" height="60" fill="url(#c)"/>
+  <rect x="10" y="90" width="90" height="60" fill="url(#d)"/>
+  <rect x="120" y="90" width="110" height="60" rx="12" fill="url(#e)"/>
+</svg>

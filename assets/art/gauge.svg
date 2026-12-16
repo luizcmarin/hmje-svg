@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- dashes, caps, CSS, text -->
+  <style>
+    path, circle { fill: none; stroke-width: 10 }
+    .track { stroke: #dee2e6; stroke-dasharray: 2 6.2 }
+    .value { stroke: url(#v); stroke-linecap: round }
+    text { font-family: Pretendard, sans-serif; text-anchor: middle; fill: #212529 }
+    #number { font-size: 30px; font-weight: 800 }
+    .unit { font-size: 11px; fill: #868e96 }
+  </style>
+  <defs><linearGradient id="v"><stop stop-color="#20c997"/><stop offset="1" stop-color="#228be6"/></linearGradient></defs>
+  <path class="track" d="M25.4 94.6A49 49 0 1 1 94.6 94.6"/>
+  <path class="value" d="M25.4 94.6A49 49 0 1 1 94.6 94.6" pathLength="100" stroke-dasharray="72 200"/>
+  <text id="number" x="60" y="68">72</text>
+  <text class="unit" x="60" y="86">km/h</text>
+</svg>

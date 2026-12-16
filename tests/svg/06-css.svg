@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style><![CDATA[
+    /* comment */
+    @media print { rect { fill: black } }
+    rect { fill: #adb5bd; stroke: #495057; stroke-width: 2px }
+    .warm, .hot { fill: #ff922b }
+    rect.hot { fill: #f03e3e }
+    #one { fill: #37b24d }
+    g.box > rect { stroke: none }
+    g.box g rect { fill: #7048e8 !important }
+    .a.b { stroke-dasharray: 6 3 }
+    circle { fill: none; stroke: rgb(0, 104, 201); stroke-width: 6 }
+  ]]></style>
+  <rect x="10" y="10" width="40" height="40"/>
+  <rect class="warm" x="60" y="10" width="40" height="40"/>
+  <rect class="hot" x="110" y="10" width="40" height="40"/>
+  <rect id="one" class="hot" x="160" y="10" width="40" height="40"/>
+  <g class="box">
+    <rect x="10" y="70" width="40" height="40"/>
+    <g><rect x="60" y="70" width="40" height="40" style="fill: yellow"/></g>
+    <rect x="110" y="70" width="40" height="40" style="fill: #15aabf; stroke: #0b7285; stroke-width: 6"/>
+  </g>
+  <rect class="a b" x="165" y="72" width="60" height="36" fill="red"/>
+  <circle cx="40" cy="135" r="15" style="stroke-opacity:.5"/>
+  <circle cx="100" cy="135" r="15"/>
+</svg>

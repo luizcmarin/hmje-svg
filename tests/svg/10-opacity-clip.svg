@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <defs>
+    <clipPath id="c"><circle cx="40" cy="120" r="30"/></clipPath>
+    <clipPath id="t"><path d="M90 90h60v60h-60zM105 105h30v30h-30z" clip-rule="evenodd"/></clipPath>
+    <clipPath id="b" clipPathUnits="objectBoundingBox"><path d="M.5 0L1 1H0z"/></clipPath>
+  </defs>
+  <g opacity="0.5"><circle cx="30" cy="40" r="22" fill="red"/><circle cx="56" cy="40" r="22" fill="blue"/></g>
+  <g><circle cx="110" cy="40" r="22" fill="red" opacity=".5"/><circle cx="136" cy="40" r="22" fill="blue" opacity="50%"/></g>
+  <circle cx="200" cy="40" r="24" fill="#40c057" stroke="#000" stroke-width="12" opacity="0.4"/>
+  <g clip-path="url(#c)"><rect x="0" y="80" width="80" height="40" fill="#f59f00"/><rect x="0" y="120" width="80" height="40" fill="#1098ad"/></g>
+  <rect x="80" y="80" width="80" height="80" fill="#ae3ec9" clip-path="url(#t)"/>
+  <rect x="170" y="90" width="60" height="60" fill="#e8590c" clip-path="url(#b)" fill-opacity=".8"/>
+</svg>

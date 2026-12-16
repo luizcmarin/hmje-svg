@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="100%" height="100%">
+  <style>
+    .axis { stroke: #ced4da; stroke-width: 1 } .label { font: 600 9px Pretendard, sans-serif; fill: #868e96; text-anchor: middle }
+    .title { font: bold 13px Pretendard, sans-serif; fill: #212529 }
+  </style>
+  <defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#4c6ef5" stop-opacity=".45"/><stop offset="1" stop-color="#4c6ef5" stop-opacity="0"/></linearGradient></defs>
+  <rect width="100%" height="100%" rx="8" fill="#fff"/>
+  <text class="title" x="14" y="22">월별 방문자 / Visitors</text>
+  <g class="axis"><path d="M20 50H226M20 80H226M20 110H226" stroke-dasharray="2 3"/><path d="M20 135H226"/></g>
+  <path d="M30 118L66 96L102 104L138 70L174 78L214 46V135H30Z" fill="url(#area)"/>
+  <path d="M30 118L66 96L102 104L138 70L174 78L214 46" fill="none" stroke="#4c6ef5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#fff" stroke="#4c6ef5" stroke-width="2"><circle cx="30" cy="118" r="3.5"/><circle cx="66" cy="96" r="3.5"/><circle cx="102" cy="104" r="3.5"/><circle cx="138" cy="70" r="3.5"/><circle cx="174" cy="78" r="3.5"/><circle cx="214" cy="46" r="3.5"/></g>
+  <g class="label"><text x="30" y="149">1월</text><text x="66" y="149">2월</text><text x="102" y="149">3월</text><text x="138" y="149">4월</text><text x="174" y="149">5월</text><text x="214" y="149">6월</text></g>
+</svg>

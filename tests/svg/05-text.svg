@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" font-family="Pretendard">
+  <defs><linearGradient id="g"><stop stop-color="#e03131"/><stop offset="1" stop-color="#1971c2"/></linearGradient></defs>
+  <text x="10" y="28" font-size="24" font-weight="700" fill="url(#g)">훈민정음 HMJE</text>
+  <text x="120" y="52" font-size="14" text-anchor="middle">AVATAR Ação, coração</text>
+  <text x="230" y="74" font-size="14" text-anchor="end" fill="#495057">right <tspan font-weight="800" fill="#d6336c">bold</tspan> end</text>
+  <text x="10" y="74" font-size="12" font-family="D2Coding, monospace">x = a + b;</text>
+  <text y="112" font-size="34" font-weight="900" fill="none" stroke="#2b8a3e" stroke-width="1.2"><tspan x="10">가</tspan><tspan x="60">나</tspan><tspan x="110" dy="-6">다</tspan></text>
+  <text transform="translate(190 130) rotate(-30)" font-size="18" font-family="Montserrat" font-weight="600" text-anchor="middle" fill="#6741d9">Rotate</text>
+  <text x="10 26 42 58" y="145" font-size="16">SPAC</text>
+  <text x="90" y="145" font-size="16" letter-spacing="3">wide &amp; far</text>
+</svg>

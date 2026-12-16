@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#212529" stroke-width="12">
+  <path d="M20 20h50"/>
+  <path d="M100 20h50" stroke-linecap="round"/>
+  <path d="M180 20h40" stroke-linecap="square"/>
+  <path d="M15 90l25-40 25 40"/>
+  <path d="M90 90l25-40 25 40" stroke-linejoin="round"/>
+  <path d="M165 90l25-40 25 40" stroke-linejoin="bevel"/>
+  <path d="M15 145l30-32 2 32" stroke-miterlimit="2"/>
+  <path d="M75 145l8-30 8 30" stroke-miterlimit="20" stroke-width="6"/>
+  <path d="M120 115h30v30h-30z" stroke-width="8"/>
+  <path d="M180 130h0" stroke-linecap="round"/>
+  <path d="M200 130h0" stroke-linecap="square"/>
+  <path d="M220 110c-14 20 14 20 0 40" stroke-width="10" stroke-linecap="round" stroke="#f08c00"/>
+</svg>
